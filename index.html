@@ -52,7 +52,7 @@
     .card { background: var(--surface); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
 
     /* ── WEATHER ── */
-    .weather-card { flex: 0 0 54%; padding: 0; background: linear-gradient(160deg,#1c3d7a 0%,#2e6bbf 55%,#4a8fd4 100%); border: none; position: relative; }
+    .weather-card { flex: 0 0 38%; padding: 0; background: linear-gradient(160deg,#1c3d7a 0%,#2e6bbf 55%,#4a8fd4 100%); border: none; position: relative; }
     body.night .weather-card { background: linear-gradient(160deg,#0e1e3d 0%,#182e5a 55%,#1f4070 100%); }
     .wx-inner { position: absolute; inset: 0; padding: 16px 18px 14px; display: flex; gap: 14px; color: #fff; }
     .wx-left { display: flex; flex-direction: column; justify-content: space-between; flex: 0 0 auto; min-width: 140px; }
@@ -70,22 +70,20 @@
     .wx-h-temp { font-size: 13px; font-weight: 500; margin-left: auto; }
     .weather-loading { font-size: 13px; color: rgba(255,255,255,0.7); text-align: center; padding: 8px; }
 
-    /* ── AI CHAT ── */
-    .chat-card { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 0; }
-    .chat-tabs { display: flex; gap: 5px; padding: 10px 12px 8px; flex-shrink: 0; border-bottom: 1px solid var(--border); }
-    .chat-tab { flex: 1; padding: 6px 4px; border-radius: 9px; border: none; font-size: 11px; font-weight: 500; font-family: inherit; cursor: pointer; background: transparent; color: var(--muted); transition: background 0.15s, color 0.15s; -webkit-tap-highlight-color: transparent; }
-    .chat-tab.active { background: var(--accent); color: #fff; }
-    .chat-messages { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 10px 14px; display: flex; flex-direction: column; gap: 5px; }
-    .chat-placeholder { color: var(--muted); font-size: 12px; font-style: italic; text-align: center; align-self: center; margin: auto 0; }
-    .chat-bubble { padding: 7px 10px; border-radius: 11px; font-size: 12px; line-height: 1.45; max-width: 92%; word-break: break-word; }
-    .chat-bubble.user { background: var(--accent); color: #fff; align-self: flex-end; border-bottom-right-radius: 3px; }
-    .chat-bubble.assistant { background: rgba(127,163,190,0.15); color: var(--text); align-self: flex-start; border-bottom-left-radius: 3px; }
-    .chat-bubble.loading { color: var(--muted); font-style: italic; }
-    .chat-input-row { display: flex; align-items: center; gap: 7px; padding: 8px 12px 12px; border-top: 1px solid var(--border); flex-shrink: 0; }
-    .chat-input { flex: 1; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: rgba(255,255,255,0.65); color: var(--text); font-size: 12px; font-family: inherit; outline: none; }
-    .chat-input:focus { border-color: var(--accent); }
-    .chat-send { width: 32px; height: 32px; border-radius: 50%; border: none; background: var(--accent); color: #fff; font-size: 15px; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0; -webkit-tap-highlight-color: transparent; transition: opacity 0.15s; }
-    .chat-send:disabled { opacity: 0.35; cursor: not-allowed; }
+    /* ── PODCASTS ── */
+    .podcast-card { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 0; }
+    .pod-tabs-scroll { flex-shrink: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; border-bottom: 1px solid var(--border); }
+    .pod-tabs-scroll::-webkit-scrollbar { display: none; }
+    .pod-tabs { display: flex; gap: 5px; padding: 10px 12px 8px; min-width: max-content; }
+    .pod-tab { padding: 6px 12px; border-radius: 9px; border: none; font-size: 11px; font-weight: 500; font-family: inherit; cursor: pointer; background: transparent; color: var(--muted); white-space: nowrap; transition: background 0.15s, color 0.15s; -webkit-tap-highlight-color: transparent; }
+    .pod-tab.active { background: var(--accent); color: #fff; }
+    .pod-list { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 4px 4px; scrollbar-width: none; }
+    .pod-list::-webkit-scrollbar { display: none; }
+    .pod-loading { color: var(--muted); font-size: 12px; font-style: italic; text-align: center; padding: 20px; }
+    .pod-item { padding: 9px 12px; border-radius: 10px; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background 0.12s; }
+    .pod-item:active { background: rgba(127,163,190,0.15); }
+    .pod-item-name { font-size: 12px; font-weight: 500; color: var(--text); line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .pod-item-date { font-size: 10px; color: var(--muted); margin-top: 3px; }
 
     /* ── THIS DAY IN HISTORY ── */
     .history-card { flex: 0 0 auto; max-height: 26%; padding: 14px 16px 12px; display: flex; flex-direction: column; gap: 8px; }
@@ -195,17 +193,16 @@
         </div>
       </div>
 
-      <div class="card chat-card">
-        <div class="chat-tabs">
-          <button class="chat-tab active" data-model="claude">Claude</button>
-          <button class="chat-tab" data-model="chatgpt">ChatGPT</button>
+      <div class="card podcast-card">
+        <div class="pod-tabs-scroll">
+          <div class="pod-tabs" id="pod-tabs">
+            <button class="pod-tab active" data-idx="0">Insight</button>
+            <button class="pod-tab" data-idx="1">Movin' Right Along</button>
+            <button class="pod-tab" data-idx="2">70 Years 70 Muppets</button>
+          </div>
         </div>
-        <div class="chat-messages" id="chat-messages">
-          <div class="chat-placeholder" id="chat-placeholder">Add API keys in ⚙ to chat</div>
-        </div>
-        <div class="chat-input-row">
-          <input class="chat-input" id="chat-input" type="text" placeholder="Ask anything…" autocomplete="off">
-          <button class="chat-send" id="chat-send">↑</button>
+        <div class="pod-list" id="pod-list">
+          <div class="pod-loading">Connect Spotify below to see episodes</div>
         </div>
       </div>
 
@@ -284,16 +281,6 @@
     <label class="s-file-label" for="bg-file">📁 Upload image from device</label>
     <input type="file" id="bg-file" accept="image/*">
     <input class="s-input" type="url" id="bg-url-input" placeholder="Or paste an image URL…">
-  </div>
-  <div class="s-divider"></div>
-  <div class="s-section">
-    <label class="s-label" for="claude-key-input">Claude API Key</label>
-    <input class="s-input" type="password" id="claude-key-input" placeholder="sk-ant-…">
-  </div>
-  <div class="s-section">
-    <label class="s-label" for="openai-key-input">OpenAI API Key</label>
-    <input class="s-input" type="password" id="openai-key-input" placeholder="sk-…">
-    <div style="font-size:10px;color:var(--muted);line-height:1.4;">Keys stored on device only. <strong>console.anthropic.com</strong> / <strong>platform.openai.com</strong></div>
   </div>
   <div class="s-row">
     <button class="btn btn-primary" id="settings-save">Save</button>
@@ -472,7 +459,8 @@ async function fetchPlaylistTracks(playlistId) {
     </div>`).join('');
   document.querySelectorAll('.sp-track-item').forEach(el=>{
     el.addEventListener('click',()=>{
-      spApi('PUT','/me/player/play',{context_uri:`spotify:playlist:${playlistId}`,offset:{uri:el.dataset.uri}});
+      if(!spDeviceId){ spPlayer?.connect(); return; }
+      spApi('PUT',`/me/player/play?device_id=${spDeviceId}`,{context_uri:`spotify:playlist:${playlistId}`,offset:{uri:el.dataset.uri}});
     });
   });
 }
@@ -487,8 +475,14 @@ function initSDK() {
     spPlayer.addListener('ready',({device_id})=>{
       spDeviceId=device_id; showSpPlayer();
       fetchPlaylistTracks(spActivePlaylist);
+      loadPodcastEpisodes(podActiveIdx);
     });
-    spPlayer.addListener('not_ready',()=>{spDeviceId=null;});
+    spPlayer.addListener('not_ready',()=>{
+      spDeviceId=null;
+      // SDK connection dropped (common on long-running tabs) — try to recover
+      // instead of leaving taps silently failing against a dead device.
+      setTimeout(()=>spPlayer?.connect(), 5000);
+    });
     spPlayer.addListener('player_state_changed',updatePlayerState);
     spPlayer.addListener('initialization_error',()=>showSpLogin());
     spPlayer.addListener('authentication_error',async()=>{const t=await spRefresh();if(!t)showSpLogin();});
@@ -501,10 +495,15 @@ function initSDK() {
   const s=document.createElement('script'); s.src='https://sdk.scdn.co/spotify-player.js'; document.body.appendChild(s);
 }
 
+// Reconnect when the tab comes back into view (e.g. after a long idle period)
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='visible'&&spPlayer&&!spDeviceId) spPlayer.connect();
+});
+
 async function loadPlaylist(id) {
   fetchPlaylistTracks(id);
   if(!spDeviceId) return;
-  await spApi('PUT','/me/player/play',{context_uri:`spotify:playlist:${id}`});
+  await spApi('PUT',`/me/player/play?device_id=${spDeviceId}`,{context_uri:`spotify:playlist:${id}`});
 }
 
 // Playlist tab names
@@ -559,13 +558,10 @@ document.getElementById('sp-login-btn').addEventListener('click',spLogin);
 setInterval(async()=>{ const t=await spRefresh(); if(!t) showSpLogin(); }, 45*60*1000);
 
 // ── SETTINGS ──────────────────────────────────────────────────────
-const BG_KEY='bathroom-bg', CLAUDE_KEY='claude-api-key', OPENAI_KEY='openai-api-key';
+const BG_KEY='bathroom-bg';
 function applyBg(src){ if(src){document.body.style.setProperty('--custom-bg',`url("${src}")`);document.body.classList.add('has-bg');}else{document.body.style.removeProperty('--custom-bg');document.body.classList.remove('has-bg');} }
-const savedBg=localStorage.getItem(BG_KEY), savedCK=localStorage.getItem(CLAUDE_KEY), savedOK=localStorage.getItem(OPENAI_KEY);
+const savedBg=localStorage.getItem(BG_KEY);
 if(savedBg){applyBg(savedBg);if(!savedBg.startsWith('data:'))document.getElementById('bg-url-input').value=savedBg;}
-if(savedCK) document.getElementById('claude-key-input').value=savedCK;
-if(savedOK) document.getElementById('openai-key-input').value=savedOK;
-if(savedCK||savedOK) document.getElementById('chat-placeholder').textContent='Ask me anything…';
 
 const settingsBtn=document.getElementById('settings-btn'), settingsPanel=document.getElementById('settings-panel');
 settingsBtn.addEventListener('click',e=>{e.stopPropagation();settingsPanel.classList.toggle('open');});
@@ -577,67 +573,62 @@ document.getElementById('bg-file').addEventListener('change',function(){
 document.getElementById('settings-save').addEventListener('click',()=>{
   const url=document.getElementById('bg-url-input').value.trim();
   if(url){localStorage.setItem(BG_KEY,url);applyBg(url);}
-  const ck=document.getElementById('claude-key-input').value.trim(), ok=document.getElementById('openai-key-input').value.trim();
-  if(ck)localStorage.setItem(CLAUDE_KEY,ck);else localStorage.removeItem(CLAUDE_KEY);
-  if(ok)localStorage.setItem(OPENAI_KEY,ok);else localStorage.removeItem(OPENAI_KEY);
-  if(ck||ok) document.getElementById('chat-placeholder').textContent='Ask me anything…';
   settingsPanel.classList.remove('open');
 });
 document.getElementById('bg-clear').addEventListener('click',()=>{
   localStorage.removeItem(BG_KEY); document.getElementById('bg-url-input').value=''; document.getElementById('bg-file').value=''; applyBg(null); settingsPanel.classList.remove('open');
 });
 
-// ── AI CHAT ───────────────────────────────────────────────────────
-let activeModel='claude';
-const chatHistory={claude:[],chatgpt:[]};
+// ── PODCASTS (episode list, tap opens the real Spotify app) ────────
+const POD_SHOWS=[
+  {name:'Insight with Chris Van Vliet', query:'Insight with Chris Van Vliet'},
+  {name:"Movin' Right Along", query:"Movin' Right Along: A Muppet Movie Podcast"},
+  {name:'70 Years 70 Muppets', query:'70 Years, 70 Muppets'},
+];
+const podShowIdCache={};
+let podActiveIdx=0;
 
-document.querySelectorAll('.chat-tab').forEach(tab=>{
+async function podFindShowId(query){
+  if(podShowIdCache[query]) return podShowIdCache[query];
+  const data=await spApi('GET',`/search?q=${encodeURIComponent(query)}&type=show&limit=1`);
+  const id=data?.shows?.items?.[0]?.id;
+  if(id) podShowIdCache[query]=id;
+  return id;
+}
+
+async function loadPodcastEpisodes(idx){
+  podActiveIdx=idx;
+  const list=document.getElementById('pod-list');
+  if(!spTok()){ list.innerHTML='<div class="pod-loading">Connect Spotify below to see episodes</div>'; return; }
+  list.innerHTML='<div class="pod-loading">Loading…</div>';
+  const show=POD_SHOWS[idx];
+  const id=await podFindShowId(show.query);
+  if(!id){ list.innerHTML='<div class="pod-loading">Show not found</div>'; return; }
+  const data=await spApi('GET',`/shows/${id}/episodes?limit=10&market=US`);
+  const eps=data?.items?.filter(Boolean)??[];
+  if(!eps.length){ list.innerHTML='<div class="pod-loading">No episodes found</div>'; return; }
+  list.innerHTML=eps.map(e=>`
+    <div class="pod-item" data-uri="${e.uri}">
+      <div class="pod-item-name">${e.name}</div>
+      <div class="pod-item-date">${new Date(e.release_date).toLocaleDateString('en-US',{month:'short',day:'numeric'})}</div>
+    </div>`).join('');
+  list.querySelectorAll('.pod-item').forEach(el=>{
+    el.addEventListener('click',()=>{ window.location=el.dataset.uri; });
+  });
+}
+
+document.querySelectorAll('.pod-tab').forEach(tab=>{
   tab.addEventListener('click',()=>{
-    document.querySelectorAll('.chat-tab').forEach(t=>t.classList.remove('active'));
-    tab.classList.add('active'); activeModel=tab.dataset.model; renderChat();
+    document.querySelectorAll('.pod-tab').forEach(t=>t.classList.remove('active'));
+    tab.classList.add('active');
+    loadPodcastEpisodes(Number(tab.dataset.idx));
   });
 });
 
-function renderChat(){
-  const box=document.getElementById('chat-messages'), hist=chatHistory[activeModel];
-  if(!hist.length){
-    const hasKey=activeModel==='claude'?localStorage.getItem(CLAUDE_KEY):localStorage.getItem(OPENAI_KEY);
-    box.innerHTML=`<div class="chat-placeholder">${hasKey?'Ask me anything…':'Add API key in ⚙ to chat'}</div>`;
-    return;
-  }
-  box.innerHTML=hist.map(m=>`<div class="chat-bubble ${m.role==='user'?'user':'assistant'}">${m.content}</div>`).join('');
-  box.scrollTop=box.scrollHeight;
-}
-
-async function sendChat(){
-  const input=document.getElementById('chat-input'), sendBtn=document.getElementById('chat-send');
-  const text=input.value.trim(); if(!text) return;
-  const ck=localStorage.getItem(CLAUDE_KEY), ok=localStorage.getItem(OPENAI_KEY);
-  if(activeModel==='claude'&&!ck){document.getElementById('chat-placeholder').textContent='Add Claude API key in ⚙ Settings';return;}
-  if(activeModel==='chatgpt'&&!ok){document.getElementById('chat-placeholder').textContent='Add OpenAI API key in ⚙ Settings';return;}
-  chatHistory[activeModel].push({role:'user',content:text});
-  input.value=''; sendBtn.disabled=true; renderChat();
-  const box=document.getElementById('chat-messages');
-  const dot=document.createElement('div'); dot.className='chat-bubble loading'; dot.textContent='…'; box.appendChild(dot); box.scrollTop=box.scrollHeight;
-  try{
-    let reply='';
-    if(activeModel==='claude'){
-      const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'Content-Type':'application/json','x-api-key':ck,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
-        body:JSON.stringify({model:'claude-haiku-4-5-20251001',max_tokens:512,system:'You are a helpful assistant. Keep responses concise.',messages:chatHistory[activeModel].map(m=>({role:m.role,content:m.content}))})});
-      const d=await r.json(); reply=d.content?.[0]?.text??`Error: ${d.error?.message??'unknown'}`;
-    }else{
-      const r=await fetch('https://api.openai.com/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${ok}`},
-        body:JSON.stringify({model:'gpt-4o-mini',max_tokens:512,messages:[{role:'system',content:'You are a helpful assistant. Keep responses concise.'},...chatHistory[activeModel].map(m=>({role:m.role,content:m.content}))]})});
-      const d=await r.json(); reply=d.choices?.[0]?.message?.content??`Error: ${d.error?.message??'unknown'}`;
-    }
-    chatHistory[activeModel].push({role:'assistant',content:reply});
-    if(chatHistory[activeModel].length>6) chatHistory[activeModel]=chatHistory[activeModel].slice(-6);
-  }catch(e){chatHistory[activeModel].push({role:'assistant',content:'Network error.'});}
-  finally{sendBtn.disabled=false;renderChat();}
-}
-
-document.getElementById('chat-send').addEventListener('click',sendChat);
-document.getElementById('chat-input').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendChat();}});
+// ── AUTO-RELOAD WATCHDOG ────────────────────────────────────────────
+// Long-running kiosk tabs can silently freeze (Safari suspends/starves them).
+// Reload periodically so the display self-heals instead of staying stuck for days.
+setTimeout(()=>window.location.reload(), 4*60*60*1000);
 </script>
 </body>
 </html>
