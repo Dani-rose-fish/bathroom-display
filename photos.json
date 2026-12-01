@@ -1,0 +1,578 @@
+[
+ {
+  "title": "Street market on Mulberry Street",
+  "borough": "Manhattan",
+  "date": "1900",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a27000/4a27200/4a27270v.jpg",
+  "source": "https://www.loc.gov/item/2016817801/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "Mulberry Bend Park",
+  "borough": "Manhattan",
+  "date": "1905",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12600/4a12691v.jpg",
+  "source": "https://www.loc.gov/item/2016794945/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "The Flatiron Building",
+  "borough": "Manhattan",
+  "date": "1902",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17000/4a17018v.jpg",
+  "source": "https://www.loc.gov/item/2016807533/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "Sheep grazing in Central Park",
+  "borough": "Manhattan",
+  "date": "1900",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a11000/4a11100/4a11102v.jpg",
+  "source": "https://www.loc.gov/item/2016803375/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "Gondolas in Central Park",
+  "borough": "Manhattan",
+  "date": "1900",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a08000/4a08700/4a08744v.jpg",
+  "source": "https://www.loc.gov/item/2016808557/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "Times Square",
+  "borough": "Manhattan",
+  "date": "1943",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d19000/8d19900/8d19906v.jpg",
+  "source": "https://www.loc.gov/item/2017856479/",
+  "crop": [
+   0.075,
+   0.04,
+   0.045,
+   0.04
+  ]
+ },
+ {
+  "title": "The waterfront at the Staten Island Ferry",
+  "borough": "Manhattan",
+  "date": "1900",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a09000/4a09200/4a09252v.jpg",
+  "source": "https://www.loc.gov/item/2016808912/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "Dreamland, Coney Island",
+  "borough": "Brooklyn",
+  "date": "1905",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17500/4a17571v.jpg",
+  "source": "https://www.loc.gov/item/2016809464/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "The Luna Park promenade, Coney Island",
+  "borough": "Brooklyn",
+  "date": "1903",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17500/4a17583v.jpg",
+  "source": "https://www.loc.gov/item/2016809475/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "Pony rides at Coney Island",
+  "borough": "Brooklyn",
+  "date": "1900",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17400/4a17429v.jpg",
+  "source": "https://www.loc.gov/item/2016809337/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "Goat carriages at Coney Island",
+  "borough": "Brooklyn",
+  "date": "1900",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17400/4a17430v.jpg",
+  "source": "https://www.loc.gov/item/2016809338/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "The beach at Coney Island",
+  "borough": "Brooklyn",
+  "date": "1901",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a05000/4a05500/4a05573v.jpg",
+  "source": "https://www.loc.gov/item/2016799364/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "Brooklyn Navy Yard",
+  "borough": "Brooklyn",
+  "date": "1903",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a15000/4a15400/4a15442v.jpg",
+  "source": "https://www.loc.gov/item/2016795224/",
+  "crop": [
+   0.065,
+   0.06,
+   0.065,
+   0.06
+  ]
+ },
+ {
+  "title": "Sewing flags at the Brooklyn Navy Yard",
+  "borough": "Brooklyn",
+  "date": "1917",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/ggbain/24800/24841v.jpg",
+  "source": "https://www.loc.gov/item/2014705023/",
+  "crop": [
+   0.04,
+   0.035,
+   0.04,
+   0.035
+  ]
+ },
+ {
+  "title": "Children coming home from school, Red Hook",
+  "borough": "Brooklyn",
+  "date": "1942",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d06000/8d06200/8d06235v.jpg",
+  "source": "https://www.loc.gov/item/2017833422/",
+  "crop": [
+   0.075,
+   0.04,
+   0.045,
+   0.04
+  ]
+ },
+ {
+  "title": "The crowd at Nathan's, Coney Island",
+  "borough": "Brooklyn",
+  "date": "1947",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/ds/05400/05429v.jpg",
+  "source": "https://www.loc.gov/item/2014646073/",
+  "crop": [
+   0.025,
+   0.025,
+   0.025,
+   0.025
+  ]
+ },
+ {
+  "title": "Nathan's, Coney Island",
+  "borough": "Brooklyn",
+  "date": "1954",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/ds/05400/05430v.jpg",
+  "source": "https://www.loc.gov/item/2014646074/",
+  "crop": [
+   0.025,
+   0.025,
+   0.025,
+   0.025
+  ]
+ },
+ {
+  "title": "Aboard the Staten Island Ferry",
+  "borough": "Staten Island",
+  "date": "1952",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/69300/69385v.jpg",
+  "source": "https://www.loc.gov/item/2020635618/",
+  "crop": [
+   0.025,
+   0.025,
+   0.025,
+   0.025
+  ]
+ },
+ {
+  "title": "The Unisphere at the World's Fair",
+  "borough": "Queens",
+  "date": "1964",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/New_York_World%27s_Fair_August_1964.jpeg/1280px-New_York_World%27s_Fair_August_1964.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Anthony Conti · CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:New_York_World%27s_Fair_August_1964.jpeg"
+ },
+ {
+  "title": "The Unisphere and its fountains",
+  "borough": "Queens",
+  "date": "1964",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/New_York_World%27s_Fair_-_Unisphere_%284626691010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credit": "Roger W · CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:New_York_World%27s_Fair_-_Unisphere_(4626691010).jpg"
+ },
+ {
+  "title": "The Manhattan Bridge from DUMBO",
+  "borough": "Brooklyn",
+  "date": "1974",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/MANHATTAN_BRIDGE_TOWER_IN_BROOKLYN%2C_NEW_YORK_CITY%2C_FRAMED_THROUGH_NEARBY_BUILDINGS._BROOKLYN_REMAINS_ONE_OF_AMERICA%27S..._-_NARA_-_555898.jpg/1280px-MANHATTAN_BRIDGE_TOWER_IN_BROOKLYN%2C_NEW_YORK_CITY%2C_FRAMED_THROUGH_NEARBY_BUILDINGS._BROOKLYN_REMAINS_ONE_OF_AMERICA%27S..._-_NARA_-_555898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Danny Lyon · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:MANHATTAN_BRIDGE_TOWER_IN_BROOKLYN,_NEW_YORK_CITY,_FRAMED_THROUGH_NEARBY_BUILDINGS._BROOKLYN_REMAINS_ONE_OF_AMERICA%27S..._-_NARA_-_555898.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Brownstones in Park Slope",
+  "borough": "Brooklyn",
+  "date": "1974",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/BLOCK_OF_BROWNSTONE_RESIDENCES_IN_PARK_SLOPE_OF_BROOKLYN_NEW_YORK_CITY._BROOKLYN_REMAINS_ONE_OF_AMERICA%27S_BEST..._-_NARA_-_555920.jpg/1280px-BLOCK_OF_BROWNSTONE_RESIDENCES_IN_PARK_SLOPE_OF_BROOKLYN_NEW_YORK_CITY._BROOKLYN_REMAINS_ONE_OF_AMERICA%27S_BEST..._-_NARA_-_555920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Danny Lyon · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:BLOCK_OF_BROWNSTONE_RESIDENCES_IN_PARK_SLOPE_OF_BROOKLYN_NEW_YORK_CITY._BROOKLYN_REMAINS_ONE_OF_AMERICA%27S_BEST..._-_NARA_-_555920.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Row houses on Bond Street",
+  "borough": "Brooklyn",
+  "date": "1974",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/ROW_HOUSES_ON_BOND_STREET_IN_BROOKLYN%2C_NEW_YORK_CITY_BROOKLYN_REMAINS_ONE_OF_AMERICA%27S_BEST_SURVIVING_EXAMPLES_OF_A..._-_NARA_-_555942.jpg/1280px-ROW_HOUSES_ON_BOND_STREET_IN_BROOKLYN%2C_NEW_YORK_CITY_BROOKLYN_REMAINS_ONE_OF_AMERICA%27S_BEST_SURVIVING_EXAMPLES_OF_A..._-_NARA_-_555942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Danny Lyon · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:ROW_HOUSES_ON_BOND_STREET_IN_BROOKLYN,_NEW_YORK_CITY_BROOKLYN_REMAINS_ONE_OF_AMERICA%27S_BEST_SURVIVING_EXAMPLES_OF_A..._-_NARA_-_555942.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Under the elevated train, Bushwick Avenue",
+  "borough": "Brooklyn",
+  "date": "1974",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/THE_UNDERSIDE_OF_AN_ELEVATED_TRAIN_PLATFORM_IS_PART_OF_THE_ENVIRONMENT_ON_BUSHWICK_AVENUE_IN_BROOKLYN%2C_NEW_YORK_CITY..._-_NARA_-_555930.jpg/1280px-THE_UNDERSIDE_OF_AN_ELEVATED_TRAIN_PLATFORM_IS_PART_OF_THE_ENVIRONMENT_ON_BUSHWICK_AVENUE_IN_BROOKLYN%2C_NEW_YORK_CITY..._-_NARA_-_555930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Danny Lyon · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:THE_UNDERSIDE_OF_AN_ELEVATED_TRAIN_PLATFORM_IS_PART_OF_THE_ENVIRONMENT_ON_BUSHWICK_AVENUE_IN_BROOKLYN,_NEW_YORK_CITY..._-_NARA_-_555930.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Two friends in Lynch Park",
+  "borough": "Brooklyn",
+  "date": "1974",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Two_girls_pose_in_front_of_a_wall_of_graffiti_in_Lynch_Park_in_Brooklyn%2C_N.Y.%2C_in_June_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credit": "Danny Lyon · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Two_girls_pose_in_front_of_a_wall_of_graffiti_in_Lynch_Park_in_Brooklyn,_N.Y.,_in_June_1974.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "On the steps at Lynch Park",
+  "borough": "Brooklyn",
+  "date": "1974",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/LATIN_YOUTHS_AT_LYNCH_PARK_IN_BROOKLYN%2C_NEW_YORK_CITY._THE_INNER_CITY_TODAY_IS_AN_ABSOLUTE_CONTRADICTION_TO_THE_MAIN..._-_NARA_-_555906.jpg/1280px-LATIN_YOUTHS_AT_LYNCH_PARK_IN_BROOKLYN%2C_NEW_YORK_CITY._THE_INNER_CITY_TODAY_IS_AN_ABSOLUTE_CONTRADICTION_TO_THE_MAIN..._-_NARA_-_555906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Danny Lyon · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:LATIN_YOUTHS_AT_LYNCH_PARK_IN_BROOKLYN,_NEW_YORK_CITY._THE_INNER_CITY_TODAY_IS_AN_ABSOLUTE_CONTRADICTION_TO_THE_MAIN..._-_NARA_-_555906.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Three girls in Brooklyn",
+  "borough": "Brooklyn",
+  "date": "1974",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/THREE_YOUNG_GIRLS_IN_BROOKLYN%2C_NEW_YORK_CITY._THE_INNER_CITY_TODAY_IS_AN_ABSOLUTE_CONTRADICTION_TO_THE_MAIN_STREAM..._-_NARA_-_555941.jpg/1280px-THREE_YOUNG_GIRLS_IN_BROOKLYN%2C_NEW_YORK_CITY._THE_INNER_CITY_TODAY_IS_AN_ABSOLUTE_CONTRADICTION_TO_THE_MAIN_STREAM..._-_NARA_-_555941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Danny Lyon · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:THREE_YOUNG_GIRLS_IN_BROOKLYN,_NEW_YORK_CITY._THE_INNER_CITY_TODAY_IS_AN_ABSOLUTE_CONTRADICTION_TO_THE_MAIN_STREAM..._-_NARA_-_555941.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "A painted wall",
+  "borough": "Brooklyn",
+  "date": "1974",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/GRAFFITI_WITH_A_SUPERGRAPHIC_%22VAIL%22_AND_OTHER_WORDS_ON_A_WALL_IN_BROOKLYN%2C_NEW_YORK_CITY._THE_INNER_CITY_TODAY_IS_AN..._-_NARA_-_555939.jpg/1280px-GRAFFITI_WITH_A_SUPERGRAPHIC_%22VAIL%22_AND_OTHER_WORDS_ON_A_WALL_IN_BROOKLYN%2C_NEW_YORK_CITY._THE_INNER_CITY_TODAY_IS_AN..._-_NARA_-_555939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Danny Lyon · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:GRAFFITI_WITH_A_SUPERGRAPHIC_%22VAIL%22_AND_OTHER_WORDS_ON_A_WALL_IN_BROOKLYN,_NEW_YORK_CITY._THE_INNER_CITY_TODAY_IS_AN..._-_NARA_-_555939.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "The Midtown skyline from Queens",
+  "borough": "Queens",
+  "date": "1974",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/MIDTOWN_SKYLINE_OF_NEW_YORK_CITY_SEEN_FROM_QUEENS._THIS_PROJECT_IS_A_PORTRAIT_OF_THE_INNER_CITY_ENVIRONMENT_SHOWING..._-_NARA_-_555938.jpg/1280px-MIDTOWN_SKYLINE_OF_NEW_YORK_CITY_SEEN_FROM_QUEENS._THIS_PROJECT_IS_A_PORTRAIT_OF_THE_INNER_CITY_ENVIRONMENT_SHOWING..._-_NARA_-_555938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Danny Lyon · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:MIDTOWN_SKYLINE_OF_NEW_YORK_CITY_SEEN_FROM_QUEENS._THIS_PROJECT_IS_A_PORTRAIT_OF_THE_INNER_CITY_ENVIRONMENT_SHOWING..._-_NARA_-_555938.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Traffic on Queens Boulevard",
+  "borough": "Queens",
+  "date": "1973",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/ON_QUEENS_BOULEVARD_IN_QUEENS%2C_HEADED_TOWARD_THE_EAST_RIVER_AND_MANHATTAN_-_NARA_-_549886.jpg/1280px-ON_QUEENS_BOULEVARD_IN_QUEENS%2C_HEADED_TOWARD_THE_EAST_RIVER_AND_MANHATTAN_-_NARA_-_549886.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Dan McCoy · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:ON_QUEENS_BOULEVARD_IN_QUEENS,_HEADED_TOWARD_THE_EAST_RIVER_AND_MANHATTAN_-_NARA_-_549886.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Riding the Staten Island Ferry",
+  "borough": "Staten Island",
+  "date": "1973",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/INTERLUDE_FOR_RELAXATION_ON_THE_STATEN_ISLAND_FERRY_-_NARA_-_549897.jpg/1280px-INTERLUDE_FOR_RELAXATION_ON_THE_STATEN_ISLAND_FERRY_-_NARA_-_549897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wil Blanche · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:INTERLUDE_FOR_RELAXATION_ON_THE_STATEN_ISLAND_FERRY_-_NARA_-_549897.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Morning papers on the Staten Island Ferry",
+  "borough": "Staten Island",
+  "date": "1973",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/ON_THE_STATEN_ISLAND_FERRY_IN_NEW_YORK_HARBOR%27S_UPPER_BAY_-_NARA_-_549893.jpg/1280px-ON_THE_STATEN_ISLAND_FERRY_IN_NEW_YORK_HARBOR%27S_UPPER_BAY_-_NARA_-_549893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wil Blanche · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:ON_THE_STATEN_ISLAND_FERRY_IN_NEW_YORK_HARBOR%27S_UPPER_BAY_-_NARA_-_549893.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "The ferry in New York Harbor",
+  "borough": "Staten Island",
+  "date": "1973",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/THE_STATEN_ISLAND_FERRY_IN_NEW_YORK_HARBOR%27S_UPPER_BAY_-_NARA_-_549889.jpg/1280px-THE_STATEN_ISLAND_FERRY_IN_NEW_YORK_HARBOR%27S_UPPER_BAY_-_NARA_-_549889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wil Blanche · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:THE_STATEN_ISLAND_FERRY_IN_NEW_YORK_HARBOR%27S_UPPER_BAY_-_NARA_-_549889.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "South Beach",
+  "borough": "Staten Island",
+  "date": "1973",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/SOUTH_BEACH%2C_STATEN_ISLAND%2C_IS_SAFE_FOR_SWIMMING_-_NARA_-_547840.jpg/1280px-SOUTH_BEACH%2C_STATEN_ISLAND%2C_IS_SAFE_FOR_SWIMMING_-_NARA_-_547840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Arthur Tress · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:SOUTH_BEACH,_STATEN_ISLAND,_IS_SAFE_FOR_SWIMMING_-_NARA_-_547840.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Lunch in the car on Hylan Boulevard",
+  "borough": "Staten Island",
+  "date": "1973",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/LUNCH_IN_THE_CAR-HYLAN_BOULEVARD%2C_STATEN_ISLAND_-_NARA_-_547851.jpg/1280px-LUNCH_IN_THE_CAR-HYLAN_BOULEVARD%2C_STATEN_ISLAND_-_NARA_-_547851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Arthur Tress · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:LUNCH_IN_THE_CAR-HYLAN_BOULEVARD,_STATEN_ISLAND_-_NARA_-_547851.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Commuters at the ferry terminal",
+  "borough": "Manhattan",
+  "date": "1973",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/COMMUTERS_AT_THE_STATEN_ISLAND_FERRY_TERMINAL_IN_LOWER_MANHATTAN%27S_BATTERY_PARK_AREA_-_NARA_-_549905.jpg/1280px-COMMUTERS_AT_THE_STATEN_ISLAND_FERRY_TERMINAL_IN_LOWER_MANHATTAN%27S_BATTERY_PARK_AREA_-_NARA_-_549905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wil Blanche · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:COMMUTERS_AT_THE_STATEN_ISLAND_FERRY_TERMINAL_IN_LOWER_MANHATTAN%27S_BATTERY_PARK_AREA_-_NARA_-_549905.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "Spring flower sale on East 30th Street",
+  "borough": "Manhattan",
+  "date": "1973",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/SPRING_FLOWER_SALE%2C_HELD_IN_A_PARKING_LOT_ON_EAST_30TH_STREET_BETWEEN_LEXINGTON_AND_PARK_AVENUES._SALE_WAS_ORGANIZED..._-_NARA_-_551699.jpg/1280px-SPRING_FLOWER_SALE%2C_HELD_IN_A_PARKING_LOT_ON_EAST_30TH_STREET_BETWEEN_LEXINGTON_AND_PARK_AVENUES._SALE_WAS_ORGANIZED..._-_NARA_-_551699.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Suzanne Szasz · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:SPRING_FLOWER_SALE,_HELD_IN_A_PARKING_LOT_ON_EAST_30TH_STREET_BETWEEN_LEXINGTON_AND_PARK_AVENUES._SALE_WAS_ORGANIZED..._-_NARA_-_551699.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "A neighborhood playground in Chelsea",
+  "borough": "Manhattan",
+  "date": "1973",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/A_VACANT_LOT_AT_22ND_STREET_AND_10TH_AVENUE_WAS_TRANSFORMED_BY_THE_CHELSEA_NEIGHBORHOOD_ASSOCIATION_INTO_THIS..._-_NARA_-_551667.jpg/1280px-A_VACANT_LOT_AT_22ND_STREET_AND_10TH_AVENUE_WAS_TRANSFORMED_BY_THE_CHELSEA_NEIGHBORHOOD_ASSOCIATION_INTO_THIS..._-_NARA_-_551667.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Suzanne Szasz · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:A_VACANT_LOT_AT_22ND_STREET_AND_10TH_AVENUE_WAS_TRANSFORMED_BY_THE_CHELSEA_NEIGHBORHOOD_ASSOCIATION_INTO_THIS..._-_NARA_-_551667.jpg",
+  "crop": [
+   0.02,
+   0.015,
+   0.02,
+   0.015
+  ]
+ },
+ {
+  "title": "The Brooklyn Bridge from a Water Street rooftop",
+  "borough": "Brooklyn",
+  "date": "1982",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/View_looking_NE_at_Brooklyn_Tower_from_rooftop_of_Watchtower_Building_in_Brooklyn._Jet_Lowe%2C_photographer%2C_1982._-_Brooklyn_Bridge%2C_Spanning_East_River_between_Park_Row%2C_HAER_NY%2C31-NEYO%2C90-27.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Jet Lowe · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:View_looking_NE_at_Brooklyn_Tower_from_rooftop_of_Watchtower_Building_in_Brooklyn._Jet_Lowe,_photographer,_1982._-_Brooklyn_Bridge,_Spanning_East_River_between_Park_Row,_HAER_NY,31-NEYO,90-27.tif",
+  "crop": [
+   0.065,
+   0.06,
+   0.065,
+   0.06
+  ]
+ },
+ {
+  "title": "Lunchtime on the steps of Federal Hall",
+  "borough": "Manhattan",
+  "date": "1997",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Manhattan%2C_N.Y.C._1997_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credit": "LBM1948 · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Manhattan,_N.Y.C._1997_21.jpg"
+ },
+ {
+  "title": "Wall Street",
+  "borough": "Manhattan",
+  "date": "1997",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Manhattan%2C_N.Y.C._1997_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credit": "LBM1948 · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Manhattan,_N.Y.C._1997_45.jpg"
+ },
+ {
+  "title": "Lunch hour in Liberty Park",
+  "borough": "Manhattan",
+  "date": "1997",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Manhattan%2C_N.Y.C._1997_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credit": "LBM1948 · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Manhattan,_N.Y.C._1997_43.jpg"
+ },
+ {
+  "title": "Times Square",
+  "borough": "Manhattan",
+  "date": "1910",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d04000/1d04800/1d04864v.jpg",
+  "crop": [
+   0.09,
+   0.045,
+   0.09,
+   0.045
+  ]
+ },
+ {
+  "title": "At Brooklyn Borough Hall",
+  "borough": "Brooklyn",
+  "date": "1908",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/ggbain/00000/00078v.jpg",
+  "crop": [
+   0.06,
+   0.06,
+   0.06,
+   0.04
+  ]
+ },
+ {
+  "title": "Bathing at South Beach",
+  "borough": "Staten Island",
+  "date": "1903",
+  "image": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d04000/1d04800/1d04851v.jpg",
+  "crop": [
+   0.07,
+   0.07,
+   0.28,
+   0.07
+  ]
+ }
+]
